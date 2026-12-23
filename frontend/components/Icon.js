@@ -78,8 +78,13 @@ window.AppComponents = window.AppComponents || {};
     );
   }
 
+  const API_BASE_URL = window.PULSEMAIL_API_BASE || 'https://pulsemail-ai-backend.onrender.com';
+
   async function apiFetch(url, options = {}) {
-    const res = await fetch(url, {
+    const targetUrl = url.startsWith('http://') || url.startsWith('https://')
+      ? url
+      : `${API_BASE_URL}${url}`;
+    const res = await fetch(targetUrl, {
       headers: { 'Content-Type': 'application/json', ...(options.headers || {}) },
       ...options,
     });
@@ -97,5 +102,6 @@ window.AppComponents = window.AppComponents || {};
   window.AppComponents.Icon = Icon;
   window.AppComponents.PriorityBadge = PriorityBadge;
   window.AppComponents.CategoryBadge = CategoryBadge;
+  window.AppComponents.API_BASE_URL = API_BASE_URL;
   window.AppComponents.apiFetch = apiFetch;
 })();

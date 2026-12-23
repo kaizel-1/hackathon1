@@ -285,7 +285,7 @@ window.AppComponents = window.AppComponents || {};
                     {data.related_emails.map((rel) => (
                       <a
                         key={rel.id}
-                        href={`/review/${rel.id}`}
+                        href={`?view=review&emailId=${rel.id}`}
                         className="block p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 hover:border-brand-500/40 border border-slate-200/60 dark:border-slate-800 text-xs"
                       >
                         <div className="flex items-center justify-between gap-2">

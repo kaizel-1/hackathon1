@@ -64,18 +64,22 @@
   <!-- Modular React Components (deterministic sequential Babel load) -->
   <script>
     (async function loadApp() {
+      const isFastApiStatic =
+        (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost') &&
+        window.location.port === '8000';
+      const prefix = isFastApiStatic ? '/static/' : './';
       const files = [
-        '/static/components/Icon.js',
-        '/static/components/Dashboard.js',
-        '/static/components/Inbox.js',
-        '/static/components/Workflow.js',
-        '/static/components/Analyzer.js',
-        '/static/components/Analytics.js',
-        '/static/components/ActivityHistory.js',
-        '/static/components/SettingsPage.js',
-        '/static/components/ReviewPage.js',
-        '/static/components/EvaluationPage.js',
-        '/static/app.js',
+        prefix + 'components/Icon.js',
+        prefix + 'components/Dashboard.js',
+        prefix + 'components/Inbox.js',
+        prefix + 'components/Workflow.js',
+        prefix + 'components/Analyzer.js',
+        prefix + 'components/Analytics.js',
+        prefix + 'components/ActivityHistory.js',
+        prefix + 'components/SettingsPage.js',
+        prefix + 'components/ReviewPage.js',
+        prefix + 'components/EvaluationPage.js',
+        prefix + 'app.js',
       ];
       try {
         for (const url of files) {
