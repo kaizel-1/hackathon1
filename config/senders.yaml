@@ -1,0 +1,73 @@
+vip_senders:
+  - pattern: "dean@"
+    role: "University Dean / Academic Leadership"
+    department: "Education"
+    boost: 16
+  - pattern: "hod"
+    role: "Head of Department"
+    department: "Education"
+    boost: 15
+  - pattern: "prof"
+    role: "Faculty / Professor"
+    department: "Education"
+    boost: 11
+  - pattern: "arvind.nair@"
+    role: "Faculty / Professor"
+    department: "Education"
+    boost: 11
+  - pattern: "meera.iyer@"
+    role: "Faculty / Professor"
+    department: "Education"
+    boost: 11
+  - pattern: "registrar@"
+    role: "University Registrar"
+    department: "Education"
+    boost: 12
+  - pattern: "placements@"
+    role: "Campus Placement Cell"
+    department: "Education"
+    boost: 13
+  - pattern: "hr@"
+    role: "Human Resources / Recruiting"
+    department: "Work"
+    boost: 14
+  - pattern: "recruiting@"
+    role: "Talent Acquisition"
+    department: "Work"
+    boost: 14
+  - pattern: "ceo@"
+    role: "Executive Leadership"
+    department: "Work"
+    boost: 18
+  - pattern: "director"
+    role: "Director / Management"
+    department: "Work"
+    boost: 15
+  - pattern: "vikram.mehta@"
+    role: "VP Engineering"
+    department: "Work"
+    boost: 16
+  - pattern: "security@"
+    role: "Security Operations"
+    department: "Work"
+    boost: 18
+  - pattern: "billing@"
+    role: "Billing & Finance"
+    department: "Finance"
+    boost: 14
+  - pattern: "finance@"
+    role: "Finance Department"
+    department: "Finance"
+    boost: 14
+  - pattern: "fintechglobal.com"
+    role: "Enterprise Client"
+    department: "Complaints"
+    boost: 16
+  - pattern: "support@"
+    role: "Customer Support / Escalations"
+    department: "Complaints"
+    boost: 10
+  - pattern: "admin@"
+    role: "System Administration"
+    department: "Work"
+    boost: 12

@@ -1,0 +1,120 @@
+routing_rules:
+  Work:
+    Critical:
+      queue: "Engineering Incident & Executive Queue"
+      department: "Engineering & Operations"
+      sla_hours: 1
+    High:
+      queue: "Engineering Priority Queue"
+      department: "Engineering & Operations"
+      sla_hours: 4
+    Normal:
+      queue: "Engineering Standard Queue"
+      department: "Engineering & Operations"
+      sla_hours: 24
+    Low:
+      queue: "Engineering Digest"
+      department: "Engineering & Operations"
+      sla_hours: 72
+  Education:
+    Critical:
+      queue: "Academic Urgent Deadlines"
+      department: "Academic Affairs"
+      sla_hours: 2
+    High:
+      queue: "Coursework & Placement Queue"
+      department: "Academic Affairs"
+      sla_hours: 8
+    Normal:
+      queue: "Academic Standard Queue"
+      department: "Academic Affairs"
+      sla_hours: 24
+    Low:
+      queue: "Campus Announcements"
+      department: "Academic Affairs"
+      sla_hours: 72
+  Finance:
+    Critical:
+      queue: "Finance & Fraud Escalation"
+      department: "Finance & Billing"
+      sla_hours: 1
+    High:
+      queue: "Accounts Payable & Billing"
+      department: "Finance & Billing"
+      sla_hours: 6
+    Normal:
+      queue: "Financial Statements"
+      department: "Finance & Billing"
+      sla_hours: 48
+    Low:
+      queue: "Financial Digests"
+      department: "Finance & Billing"
+      sla_hours: 96
+  Meetings:
+    Critical:
+      queue: "Immediate Calendar & Bridge Calls"
+      department: "Scheduling & Coordination"
+      sla_hours: 1
+    High:
+      queue: "Priority Scheduling Queue"
+      department: "Scheduling & Coordination"
+      sla_hours: 4
+    Normal:
+      queue: "Calendar Invites"
+      department: "Scheduling & Coordination"
+      sla_hours: 24
+    Low:
+      queue: "Optional Events"
+      department: "Scheduling & Coordination"
+      sla_hours: 72
+  Complaints:
+    Critical:
+      queue: "P1 Customer Escalations"
+      department: "Customer Escalations"
+      sla_hours: 1
+    High:
+      queue: "P2 Support & Bug Triage"
+      department: "Customer Escalations"
+      sla_hours: 4
+    Normal:
+      queue: "Customer Feedback Queue"
+      department: "Customer Escalations"
+      sla_hours: 24
+    Low:
+      queue: "Minor UI Feedback"
+      department: "Customer Escalations"
+      sla_hours: 72
+  Promotions:
+    Critical:
+      queue: "Vendor Alerts"
+      department: "Marketing & Digests"
+      sla_hours: 24
+    High:
+      queue: "Partner Offers"
+      department: "Marketing & Digests"
+      sla_hours: 48
+    Normal:
+      queue: "Promotional Inbox"
+      department: "Marketing & Digests"
+      sla_hours: 96
+    Low:
+      queue: "Promotions & Newsletters"
+      department: "Marketing & Digests"
+      sla_hours: 168
+  Personal:
+    Critical:
+      queue: "Personal Urgent Alerts"
+      department: "Personal Inbox"
+      sla_hours: 1
+    High:
+      queue: "Personal Priority Queue"
+      department: "Personal Inbox"
+      sla_hours: 6
+    Normal:
+      queue: "Personal Messages"
+      department: "Personal Inbox"
+      sla_hours: 48
+    Low:
+      queue: "Personal Digests"
+      department: "Personal Inbox"
+      sla_hours: 120

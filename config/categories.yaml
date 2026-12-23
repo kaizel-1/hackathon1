@@ -1,0 +1,185 @@
+categories:
+  - name: Work
+    description: Engineering, project deliverables, deployments, code reviews, job interviews, and workplace operations.
+    keywords:
+      - project
+      - report
+      - deployment
+      - code
+      - sprint
+      - client
+      - interview
+      - approval
+      - proposal
+      - server
+      - release
+      - outage
+      - security
+      - pull request
+    example_phrases:
+      - "URGENT Production server outage database down immediate action required"
+      - "Project proposal approval request from product manager please review"
+      - "Job interview invitation software engineer role confirm slot"
+      - "Monthly engineering report submission due tomorrow"
+    default_department: Engineering & Operations
+    default_priority: High
+    enabled: true
+
+  - name: Education
+    description: Academic courses, assignments, exams, faculty notices, campus events, and student scholarships.
+    keywords:
+      - assignment
+      - exam
+      - semester
+      - professor
+      - college
+      - university
+      - hackathon
+      - course
+      - syllabus
+      - grade
+      - transcript
+      - submission
+      - campus
+      - library
+      - viva
+      - lab
+    example_phrases:
+      - "Assignment submission deadline tonight 11:59 PM on LMS portal"
+      - "Final exam schedule released check hall ticket"
+      - "Important college announcement hackathon registration"
+      - "Scholarship application deadline approaching submit transcripts"
+    default_department: Academic Affairs
+    default_priority: High
+    enabled: true
+
+  - name: Finance
+    description: Invoices, tuition fees, bank statements, card alerts, reimbursements, and tax notices.
+    keywords:
+      - invoice
+      - payment
+      - bill
+      - bank
+      - fee
+      - tuition
+      - tax
+      - credit
+      - reimbursement
+      - transaction
+      - overdue
+      - account
+      - statement
+      - balance
+    example_phrases:
+      - "FINAL NOTICE overdue tuition fee payment account suspended"
+      - "Payment reminder credit card bill due in 2 days"
+      - "Invoice for cloud hosting services due Friday"
+      - "Suspicious transaction alert verify card purchase immediately"
+    default_department: Finance & Billing
+    default_priority: High
+    enabled: true
+
+  - name: Meetings
+    description: Calendar invitations, standups, syncs, reschedules, board reviews, and escalation calls.
+    keywords:
+      - meeting
+      - invite
+      - calendar
+      - zoom
+      - teams
+      - google meet
+      - call
+      - sync
+      - standup
+      - schedule
+      - rescheduled
+      - agenda
+      - rsvp
+      - town hall
+    example_phrases:
+      - "Urgent meeting invitation emergency client escalation call"
+      - "Board review meeting rescheduled to tomorrow 10 AM please confirm"
+      - "1:1 sync with mentor scheduled for Wednesday"
+      - "Hackathon team standup invite join Zoom link"
+    default_department: Scheduling & Coordination
+    default_priority: Normal
+    enabled: true
+
+  - name: Complaints
+    description: Customer escalations, bug reports, service delays, refund demands, and support tickets.
+    keywords:
+      - complaint
+      - issue
+      - broken
+      - crash
+      - crashed
+      - refund
+      - unsatisfied
+      - bug
+      - error
+      - escalated
+      - damaged
+      - delay
+      - delayed
+      - ticket
+      - unacceptable
+    example_phrases:
+      - "Escalated customer complaint system crashed demanding refund"
+      - "Customer complaint delayed delivery order missing"
+      - "Bug report user unable to export PDF from dashboard"
+      - "Feedback regarding slow support response time"
+    default_department: Customer Escalations
+    default_priority: High
+    enabled: true
+
+  - name: Promotions
+    description: Marketing campaigns, flash sales, student discounts, newsletters, and product digests.
+    keywords:
+      - sale
+      - discount
+      - offer
+      - deal
+      - promo
+      - subscribe
+      - unsubscribe
+      - save
+      - "off"
+      - webinar
+      - newsletter
+      - coupon
+      - clearance
+      - flash sale
+    example_phrases:
+      - "Flash sale 70% off everything ends midnight limited time offer"
+      - "Exclusive student discount on cloud credits and developer tools"
+      - "Upgrade your subscription plan today and save 40%"
+      - "Weekly design digest and free icon kit"
+    default_department: Marketing & Digests
+    default_priority: Low
+    enabled: true
+
+  - name: Personal
+    description: Family messages, travel itineraries, apartment leasing, gym summaries, and personal plans.
+    keywords:
+      - dinner
+      - family
+      - mom
+      - dad
+      - friend
+      - birthday
+      - flight
+      - weekend
+      - apartment
+      - lease
+      - doctor
+      - party
+      - gym
+      - vacation
+    example_phrases:
+      - "Emergency family call needed please call mom as soon as possible"
+      - "Flight itinerary change departure moved up by 3 hours"
+      - "Are we still on for dinner this Saturday evening"
+      - "Apartment lease renewal reminder due next week"
+    default_department: Personal Inbox
+    default_priority: Normal
+    enabled: true

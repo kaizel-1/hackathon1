@@ -1,0 +1,289 @@
+{
+  "dataset_size": 320,
+  "train_size": 256,
+  "test_size": 64,
+  "caveats": [
+    "Gold labels in data/labelled_emails.jsonl were authored by the hackathon team, not independently annotated.",
+    "The 325 legacy rows in email_intelligence.db are excluded from accuracy metrics to prevent duplicate-template inflation.",
+    "Suggested-action acceptance rate in Analytics reflects reviewer agreement, not model accuracy."
+  ],
+  "category": {
+    "labels": [
+      "Work",
+      "Education",
+      "Finance",
+      "Meetings",
+      "Complaints",
+      "Promotions",
+      "Personal"
+    ],
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": [
+      {
+        "category": "Work",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      {
+        "category": "Education",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      {
+        "category": "Finance",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "category": "Meetings",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "category": "Complaints",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      {
+        "category": "Promotions",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "category": "Personal",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      }
+    ],
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ]
+    ],
+    "cv_5fold_accuracy_mean": 0.9875,
+    "cv_5fold_accuracy_std": 0.0171,
+    "cv_5fold_macro_f1_mean": 0.9859,
+    "cv_5fold_macro_f1_std": 0.0193,
+    "baselines": {
+      "majority_class": "Work",
+      "majority_class_accuracy": 0.1875,
+      "keyword_rule_accuracy": 0.9375,
+      "keyword_rule_macro_f1": 0.9391
+    }
+  },
+  "priority": {
+    "labels": [
+      "Low",
+      "Normal",
+      "High",
+      "Critical"
+    ],
+    "accuracy": 0.7031,
+    "within_one_level_accuracy": 0.9844,
+    "macro_f1": 0.7327,
+    "confusion_matrix": [
+      [
+        12,
+        5,
+        1,
+        0
+      ],
+      [
+        5,
+        23,
+        2,
+        0
+      ],
+      [
+        0,
+        6,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "tuned_thresholds": {
+      "Critical": 99,
+      "High": 65,
+      "Normal": 28
+    },
+    "cv_5fold_accuracy_mean": 0.6906,
+    "cv_5fold_accuracy_std": 0.0404,
+    "cv_5fold_macro_f1_mean": 0.6726,
+    "cv_5fold_macro_f1_std": 0.0939,
+    "baselines": {
+      "majority_class": "Normal",
+      "majority_class_accuracy": 0.4688
+    }
+  },
+  "linking": {
+    "precision": 0.2264,
+    "recall": 1.0,
+    "gold_pairs": 48,
+    "predicted_pairs": 212
+  },
+  "extraction": {
+    "references": {
+      "precision": 0.8605,
+      "recall": 1.0
+    },
+    "dates": {
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "top_misclassifications": [
+    {
+      "email_id": "lbl_0028",
+      "task": "Priority",
+      "true_label": "Normal",
+      "predicted_label": "High",
+      "snippet": "Code Review Request: Search Indexer Refactor (PR #128)"
+    },
+    {
+      "email_id": "lbl_0029",
+      "task": "Priority",
+      "true_label": "Normal",
+      "predicted_label": "High",
+      "snippet": "Code Review Request: API Rate Limiter Refactor (PR #129)"
+    },
+    {
+      "email_id": "lbl_0054",
+      "task": "Priority",
+      "true_label": "Low",
+      "predicted_label": "Normal",
+      "snippet": "Weekly Engineering Notes: Notification Engine Maintenance Window (#1902)"
+    },
+    {
+      "email_id": "lbl_0074",
+      "task": "Priority",
+      "true_label": "High",
+      "predicted_label": "Normal",
+      "snippet": "CS415 Exam Hall Ticket & Transcript Verification"
+    },
+    {
+      "email_id": "lbl_0075",
+      "task": "Priority",
+      "true_label": "High",
+      "predicted_label": "Normal",
+      "snippet": "CS428 Exam Hall Ticket & Transcript Verification"
+    },
+    {
+      "email_id": "lbl_0149",
+      "task": "Priority",
+      "true_label": "Low",
+      "predicted_label": "Normal",
+      "snippet": "Annual Tax Summary & Financial Digest (CH-8949)"
+    },
+    {
+      "email_id": "lbl_0162",
+      "task": "Priority",
+      "true_label": "High",
+      "predicted_label": "Normal",
+      "snippet": "Board Review Rescheduled (TKT-4262): Raft Consensus Lab Architecture Sync"
+    },
+    {
+      "email_id": "lbl_0163",
+      "task": "Priority",
+      "true_label": "High",
+      "predicted_label": "Normal",
+      "snippet": "Re: Board Review Rescheduled (TKT-4262): Raft Consensus Lab Architecture Sync"
+    },
+    {
+      "email_id": "lbl_0164",
+      "task": "Priority",
+      "true_label": "High",
+      "predicted_label": "Normal",
+      "snippet": "Fwd: Board Review Rescheduled (TKT-4262): Raft Consensus Lab Architecture Sync"
+    },
+    {
+      "email_id": "lbl_0200",
+      "task": "Priority",
+      "true_label": "Low",
+      "predicted_label": "Normal",
+      "snippet": "Optional Town Hall Q&A Recording & Invite (#3800)"
+    }
+  ],
+  "legacy_priority_changes": 80,
+  "legacy_total": 325
+}

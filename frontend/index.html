@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseMail AI — Email Intelligence & Workflow Orchestration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              600: '#1e3a8a',
+              700: '#172554',
+              800: '#0f172a',
+              900: '#090d16',
+            },
+            brand: {
+              50: '#f5f3ff',
+              100: '#ede9fe',
+              500: '#8b5cf6',
+              600: '#7c3aed',
+              700: '#6d28d9',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .fade-in { animation: fadeIn 0.25s ease-out forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.7); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-200">
+  <div id="root"></div>
+
+  <!-- React 18, ReactDOM 18, Babel Standalone, Lucide Icons -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Modular React Components (deterministic sequential Babel load) -->
+  <script>
+    (async function loadApp() {
+      const files = [
+        '/static/components/Icon.js',
+        '/static/components/Dashboard.js',
+        '/static/components/Inbox.js',
+        '/static/components/Workflow.js',
+        '/static/components/Analyzer.js',
+        '/static/components/Analytics.js',
+        '/static/components/ActivityHistory.js',
+        '/static/components/SettingsPage.js',
+        '/static/components/ReviewPage.js',
+        '/static/components/EvaluationPage.js',
+        '/static/app.js',
+      ];
+      try {
+        for (const url of files) {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) throw new Error('Failed to load ' + url + ': ' + res.status);
+          const source = await res.text();
+          const result = Babel.transform(source, {
+            presets: [['react', { runtime: 'classic' }]],
+            filename: url,
+          });
+          if (!result || !result.code) throw new Error('Babel returned empty code for ' + url);
+          const fn = new Function(result.code);
+          fn();
+        }
+      } catch (err) {
+        console.error('App bootstrap error:', err);
+        const root = document.getElementById('root');
+        if (root) {
+          root.innerHTML = '<div style="padding:24px;font-family:sans-serif;color:#b91c1c;"><h2>Frontend Load Error</h2><pre>' + String(err && err.stack ? err.stack : err) + '</pre></div>';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
